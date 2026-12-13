@@ -1,11 +1,11 @@
-### IDOR / BOLA — تسريب معلومات تقارير خاصة
+### ال IDOR / BOLA — تسريب معلومات تقارير خاصة
 
 **الجزء المستهدف:**
 ```http
 POST /reports/[TEST_REPORT_ID]/reference.json
 ```
 
-**Body:**
+**الBody:**
 ```json
 {}
 ```
@@ -18,4 +18,6 @@ POST /reports/[TEST_REPORT_ID]/reference.json
 
 **التصنيف:** IDOR / BOLA — Information Disclosure.
 
-**Impact:** كشف معلومات تقارير خاصة تابعة لبرامج أخرى.
+**الImpact:** كشف معلومات تقارير خاصة تابعة لبرامج أخرى.
+
+***[Report 03](https://hackerone.com/reports/3862641)***

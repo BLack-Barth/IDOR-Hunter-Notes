@@ -1,4 +1,4 @@
-### BOLA / IDOR — حذف حملات برامج أخرى عبر GraphQL
+### الBOLA / IDOR — حذف حملات برامج أخرى عبر GraphQL
 
 **الفكرة:** إمكانية حذف Campaign تابعة لبرنامج آخر من خلال التلاعب بمعرّف `campaign_id`.
 
@@ -28,7 +28,7 @@ gid://hackerone/Campaign/244
 
 **التصنيف:** BOLA / IDOR.
 
-**Impact:** إمكانية حذف حملات برامج أخرى.
+**الImpact:** إمكانية حذف حملات برامج أخرى.
 
 **الإصلاح:** التحقق من ملكية Campaign للفريق قبل تنفيذ العملية.
 
@@ -49,4 +49,5 @@ The Campaign does not belong to the team
 
 **الدرس المستفاد:** لا يكفي التحقق من صلاحية المستخدم؛ يجب التحقق أيضاً من ملكية الـ Object والعلاقة بينه وبين الـ Parent Object.
 
-### [Report 02](https://hackerone.com/reports/1969141)
+
+***[Report 02](https://hackerone.com/reports/1969141)***

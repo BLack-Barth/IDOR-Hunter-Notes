@@ -1,4 +1,4 @@
-### IDOR / BOLA — حذف بيانات مستخدم آخر عبر GraphQL
+### الIDOR / BOLA — حذف بيانات مستخدم آخر عبر GraphQL
 
 **الفكرة:** السيرفر يسمح للمستخدم بحذف شهادة (Certification) لا يملكها.
 
@@ -19,4 +19,4 @@
 
 **الدرس المستفاد:**
 معرفة الـ ID لا تعني امتلاك صلاحية الوصول إلى الـ Object أو تعديله أو حذفه.
-#### [Report 01](https://hackerone.com/reports/2122671)
+***[Report 01](https://hackerone.com/reports/2122671)***

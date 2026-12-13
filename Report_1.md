@@ -19,4 +19,4 @@
 
 **الدرس المستفاد:**
 معرفة الـ ID لا تعني امتلاك صلاحية الوصول إلى الـ Object أو تعديله أو حذفه.
-#### (Report)[https://hackerone.com/reports/2122671]
+#### [Report 01](https://hackerone.com/reports/2122671)

@@ -7,6 +7,38 @@
 **كيف اكتُشفت؟**
 - اعتراض GraphQL Mutation.
 - ملاحظة أن `campaign_id` عبارة عن Global ID مرمّز بـ Base64.
+- التوضيح : 
+
+**الجزء المعدّل:**
+
+```json
+"campaign_id": "Z2lkOi8vaGFja2Vyb25lL0NhbXBhaWduLzI0NA=="
+```
+
+**فك ترميز Base64:**
+
+```text
+gid://hackerone/Campaign/244
+```
+
+- المعرّف الأصلي: `Campaign/244`
+- الباحث استهدف Campaign أخرى بتغيير المعرّف.
+
+**سبب الثغرة:** غياب التحقق من علاقة Campaign بالـ Team.
+
+**التصنيف:** BOLA / IDOR.
+
+**Impact:** إمكانية حذف حملات برامج أخرى.
+
+**الإصلاح:** التحقق من ملكية Campaign للفريق قبل تنفيذ العملية.
+
+**دليل الإصلاح (Retest):**
+
+```text
+The Campaign does not belong to the team
+```
+
+
 - اكتشاف إمكانية استهداف Campaign تابعة لفريق آخر.
 
 **التصنيف:** Broken Access Control → BOLA / IDOR.
